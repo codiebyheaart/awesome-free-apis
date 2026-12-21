@@ -260,6 +260,21 @@ Docs: https://developers.forem.com/api
 javascriptconst response = await fetch('https://dev.to/api/articles?tag=javascript');
 const articles = await response.json();
 
+B2B Influencers
+
+Free Tier: Read-only access without an API key
+Use Case: Find newsletters and podcasts by topic and inspect sponsor mentions
+Docs: https://b2binfluencer.marketing/for-agents/
+
+```javascript
+const response = await fetch(
+  'https://b2binfluencer.marketing/api/publications?kind=newsletter&topic=cybersecurity&limit=3'
+);
+if (!response.ok) throw new Error(`Publication search failed (${response.status})`);
+const { results } = await response.json();
+console.log(results.map(({ name, url }) => ({ name, url })));
+```
+
 # Authentication
 Auth0
 
