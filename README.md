@@ -127,6 +127,15 @@ javascriptconst response = await fetch('https://api.coinbase.com/v2/exchange-rat
 const rates = await response.json();
 console.log(rates.data.rates.USD);
 
+# Shuka Planet
+
+Free Tier: Unlimited, no API key or sign-up
+Use Case: AI subscription price comparison (ChatGPT Plus, Claude, Gemini and more) via a free public JSON API. Operator-submitted; the site also sells subscriptions itself.
+Docs: https://shukaplanet.com/en/
+
+javascriptconst response = await fetch('https://shukaplanet.com/api/prices.json');
+const data = await response.json();
+
 # Weather & Geography
 OpenWeatherMap
 
